@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Ahmed Alaa Fouad 👋
 
-<!--
-**Ahmed-Alaa-Fouad/Ahmed-Alaa-Fouad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Mechatronics Engineering Student
 
-Here are some ideas to get you started:
+🤖 Robotics & ROS Enthusiast  
+🧠 Machine Learning & Artificial Intelligence  
+💻 Python & C++ Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in building intelligent robotic systems by combining **robotics, ROS, programming, and artificial intelligence**.
+
+## 🦾 Main Interests
+
+- ROS & ROS 2
+- Robotics
+- Autonomous Systems
+- Machine Learning
+- Artificial Intelligence
+- Computer Vision
+- Python & C++
+
+## 📚 Currently Learning
+
+- ROS & ROS 2
+- Python & C++ for Robotics
+- Machine Learning
+- AI for Robotics
+
+## 🎯 Goal
+
+To become a skilled **Robotics & AI Engineer** and build intelligent autonomous systems.
+
+## 🤝 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/ahmed-alaa-fouad/)
